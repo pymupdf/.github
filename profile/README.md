@@ -14,7 +14,7 @@
   <a href="https://pypi.org/project/pymupdf"><img src="https://img.shields.io/pypi/v/pymupdf?label=PyMuPDF&color=blue" alt="PyMuPDF on PyPI"/></a>
   <a href="https://pypi.org/project/pymupdf4llm"><img src="https://img.shields.io/pypi/v/pymupdf4llm?label=pymupdf4llm&color=blue" alt="pymupdf4llm on PyPI"/></a>
   <a href="https://pymupdf.readthedocs.io"><img src="https://img.shields.io/badge/docs-live-brightgreen" alt="Documentation"/></a>
-  <a href="https://pymupdf.io/discord/artifex"><img src="https://img.shields.io/discord/1460622234811895872?color=6A7EC2&logo=discord&logoColor=white&label=Discord" alt="Discord"/></a>
+  <a href="https://pymupdf.io/discord/artifex"><img src="https://img.shields.io/discord/770681584617652264?color=6A7EC2&logo=discord&logoColor=white&label=Discord" alt="Discord"/></a>
   <a href="https://forum.mupdf.com"><img src="https://img.shields.io/badge/Forum-ff6600?logo=python&logoColor=white" alt="Forum"/></a>
   <a href="https://www.gnu.org/licenses/agpl-3.0.html"><img src="https://img.shields.io/badge/license-AGPL%20%7C%20Commercial-orange" alt="License"/></a>
 </p>
