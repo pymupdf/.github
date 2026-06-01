@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://pymupdf.io">
+  <a href="https://pymupdf.io?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=logo&utm_term=website">
     <img src="https://pymupdf.pro/images/py-mupdf4llm-github-icon.png" width="96px" alt="PyMuPDF logo"/>
   </a>
 </p>
@@ -13,9 +13,9 @@
 <p align="center">
   <a href="https://pypi.org/project/pymupdf"><img src="https://img.shields.io/pypi/v/pymupdf?label=PyMuPDF&color=blue" alt="PyMuPDF on PyPI"/></a>
   <a href="https://pypi.org/project/pymupdf4llm"><img src="https://img.shields.io/pypi/v/pymupdf4llm?label=pymupdf4llm&color=blue" alt="pymupdf4llm on PyPI"/></a>
-  <a href="https://pymupdf.readthedocs.io"><img src="https://img.shields.io/badge/docs-live-brightgreen" alt="Documentation"/></a>
-  <a href="https://pymupdf.io/discord/artifex"><img src="https://img.shields.io/discord/770681584617652264?color=6A7EC2&logo=discord&logoColor=white&label=Discord" alt="Discord"/></a>
-  <a href="https://forum.mupdf.com"><img src="https://img.shields.io/badge/Forum-ff6600?logo=python&logoColor=white" alt="Forum"/></a>
+  <a href="https://pymupdf.readthedocs.io?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=badges&utm_term=docs"><img src="https://img.shields.io/badge/docs-live-brightgreen" alt="Documentation"/></a>
+  <a href="https://artifex.com/discord/artifex?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=badges&utm_term=discord"><img src="https://img.shields.io/discord/770681584617652264?color=6A7EC2&logo=discord&logoColor=white&label=Discord" alt="Discord"/></a>
+  <a href="https://forum.mupdf.com?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=badges&utm_term=forum"><img src="https://img.shields.io/badge/Forum-ff6600?logo=python&logoColor=white" alt="Forum"/></a>
   <a href="https://www.gnu.org/licenses/agpl-3.0.html"><img src="https://img.shields.io/badge/license-AGPL%20%7C%20Commercial-orange" alt="License"/></a>
 </p>
 
@@ -51,7 +51,7 @@ pix.save("page.png")
 
 **Key capabilities:** text and image extraction · page rendering at any DPI · annotation create/edit/delete · redaction · PDF creation and merging · encryption · OCR via Tesseract · form fields · 10+ output formats
 
-→ [Documentation](https://pymupdf.readthedocs.io) · [PyPI](https://pypi.org/project/pymupdf) · [Changelog](https://pymupdf.readthedocs.io/en/latest/changes.html)
+→ [Documentation](https://pymupdf.readthedocs.io?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=documentation_link&utm_term=docs) · [PyPI](https://pypi.org/project/pymupdf) · [Changelog](https://pymupdf.readthedocs.io/en/latest/changes.html)
 
 ---
 
@@ -149,11 +149,11 @@ pip install pymupdf-fonts
 
 | Resource | Link |
 |---|---|
-| Full documentation | https://pymupdf.readthedocs.io |
-| pymupdf4llm docs | https://pymupdf.readthedocs.io/en/latest/pymupdf4llm/ |
-| Live demo | https://demo.pymupdf.io |
-| Discord | https://pymupdf.io/discord/artifex |
-| Forum | https://forum.mupdf.com |
+| Full documentation | https://pymupdf.readthedocs.io?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=documentation_community&utm_term=docs |
+| pymupdf4llm docs | https://pymupdf.readthedocs.io/en/latest/pymupdf4llm?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=documentation_community&utm_term=docs |
+| Live demo | https://demo.pymupdf.io?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=documentation_community&utm_term=demo |
+| Discord | https://pymupdf.io/discord/artifex?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=documentation_community&utm_term=discord |
+| Forum | https://forum.mupdf.com?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=documentation_community&utm_term=forum |
 | PyPI · PyMuPDF | https://pypi.org/project/pymupdf |
 | PyPI · pymupdf4llm | https://pypi.org/project/pymupdf4llm |
 | Bug reports & issues | https://github.com/pymupdf/PyMuPDF/issues |
@@ -162,10 +162,10 @@ pip install pymupdf-fonts
 
 ## License
 
-All repositories in this organisation are available under the **[GNU AGPL v3](https://www.gnu.org/licenses/agpl-3.0.html)** for open-source use, and under a **commercial licence** for proprietary applications. Commercial licences are available from [Artifex Software](https://artifex.com/licensing) — the creators and maintainers of MuPDF, PyMuPDF, and this organisation.
+All repositories in this organisation are available under the **[GNU AGPL v3](https://www.gnu.org/licenses/agpl-3.0.html)** for open-source use, and under a **commercial licence** for proprietary applications. Commercial licences are available from [Artifex Software](https://artifex.com/licensing?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=footer&utm_term=license) — the creators and maintainers of MuPDF, PyMuPDF, and this organisation.
 
 ---
 
 <p align="center">
-  <sub>Maintained by <a href="https://artifex.com">Artifex Software, Inc.</a> · <a href="https://pymupdf.io">pymupdf.io</a></sub>
+  <sub>Maintained by <a href="https://artifex.com?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=footer&utm_term=website">Artifex Software, Inc.</a> · <a href="https://pymupdf.io?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=footer&utm_term=website">pymupdf.io</a></sub>
 </p>
