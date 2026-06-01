@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://pymupdf.io?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=logo&utm_term=website">
-    <img src="https://pymupdf.pro/images/py-mupdf4llm-github-icon.png" width="96px" alt="PyMuPDF logo"/>
+  <a href="https://github.com/pymupdf/PyMuPDF">
+    <img src="https://pymupdf.pro/images/py-mupdf-github-icon.png" width="96px" alt="PyMuPDF logo"/>
   </a>
 </p>
 
