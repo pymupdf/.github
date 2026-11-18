@@ -7,7 +7,7 @@
 <h1 align="center">PyMuPDF</h1>
 
 <p align="center">
-  <strong>Layout-aware document engine for AI and a feature-rich Python toolkit for extracting, rendering and editing PDFs and other documents. A high-performance Python library for PDF processing, data extraction, and LLM document pipelines.</strong><br/>
+  <strong>Layout-aware document engine for AI and a feature-rich Python toolkit for extracting, rendering and editing PDFs and other documents. Since version 2.0, its ML-based layout analysis turns PDFs and Office files into high-quality Markdown for RAG and agents, running fast on CPU and grounding every result to its source page.</strong><br/>
 </p>
 
 <p align="center">
