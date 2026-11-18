@@ -7,7 +7,7 @@
 <h1 align="center">PyMuPDF</h1>
 
 <p align="center">
-  <strong>Layout-aware document engine for AI and a feature-rich Python toolkit for extracting, rendering and editing PDFs and other documents.</strong><br/>
+  <strong>Layout-aware document engine for AI and a feature-rich Python toolkit for extracting, rendering and editing PDFs and other documents. A high-performance Python library for PDF processing, data extraction, and LLM document pipelines.</strong><br/>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
   <a href="https://pymupdf.readthedocs.io?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=badges&utm_term=docs"><img src="https://img.shields.io/badge/docs-live-brightgreen" alt="Documentation"/></a>
   <a href="https://artifex.com/discord/artifex?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=badges&utm_term=discord"><img src="https://img.shields.io/discord/770681584617652264?color=6A7EC2&logo=discord&logoColor=white&label=Discord" alt="Discord"/></a>
   <a href="https://forum.mupdf.com?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=badges&utm_term=forum"><img src="https://img.shields.io/badge/Forum-ff6600?logo=python&logoColor=white" alt="Forum"/></a>
-  <a href="https://huggingface.co/artifex-software"><img src="https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-007ec6)" alt="Hugging Face"/></a>
+  <a href="https://huggingface.co/artifex-software"><img src="https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-00008B)" alt="Hugging Face"/></a>
   <a href="https://www.gnu.org/licenses/agpl-3.0.html"><img src="https://img.shields.io/badge/license-AGPL%20%7C%20Commercial-orange" alt="License"/></a>
 </p>
 
